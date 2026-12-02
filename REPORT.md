@@ -23,7 +23,7 @@ Domain gap (điểm AP50): 59.0
 
 ## 3. Quá trình thử nghiệm
 
-Mọi lượt dùng 30 ảnh thật, 400 vòng lặp, freeze 10, seed 0 (trừ thu12). Ảnh mô phỏng được lấy theo seed, không dùng bộ lọc night, rain, fog, min_car, min_person hay exclude. Các lượt từ thu2 đến thu6 đều so với thu2 (100 ảnh mô phỏng, không augmentation) để chỉ đổi một yếu tố. Sau đó thu7 gộp các augmentation đã giúp làm mốc mới ở 480 px, và thu8, thu9, thu11 đều so với thu7, mỗi lượt chỉ đổi một yếu tố.
+Mọi lượt dùng 30 ảnh thật, 400 vòng lặp, freeze 10, imgsz 480 và seed 0, trừ các lượt ghi rõ: thu10, thu12, thu13 dùng imgsz 640, thu11 dùng freeze 0, thu12 dùng seed 1 và thu13 dùng 800 vòng lặp. Ảnh mô phỏng được lấy theo seed, không dùng bộ lọc night, rain, fog, min_car, min_person hay exclude. Các lượt từ thu2 đến thu6 đều so với thu2 (100 ảnh mô phỏng, không augmentation) để chỉ đổi một yếu tố. Sau đó thu7 gộp các augmentation đã giúp làm mốc mới ở 480 px, và thu8, thu9, thu11 đều so với thu7, mỗi lượt chỉ đổi một yếu tố.
 
 - thu1: giả thuyết là thêm nhiều ảnh mô phỏng giúp ích. Thay đổi: 200 ảnh mô phỏng. Kết quả AP50 thật 51.6, hơn real_only 1.9 điểm. Quyết định: thử giảm số ảnh mô phỏng.
 - thu2: giả thuyết là ít ảnh mô phỏng hơn giảm lệch miền. Thay đổi: 100 ảnh mô phỏng. Kết quả 53.6 (cao hơn thu1 2.0 điểm). Quyết định: dùng 100 ảnh làm nền cho các lượt sau.
