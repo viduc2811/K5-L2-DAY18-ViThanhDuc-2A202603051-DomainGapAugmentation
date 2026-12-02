@@ -1,0 +1,17 @@
+{
+  "note": "Từ thu2, dán thêm ô tô và người cắt từ simulator vào ảnh thật để tăng số vật thể.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "paste_car": 3,
+    "paste_person": 2,
+    "apply_to": "real"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

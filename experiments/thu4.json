@@ -1,0 +1,15 @@
+{
+  "note": "Từ thu2, chỉ thêm biến đổi màu HSV để bù khác biệt ánh sáng giữa mô phỏng và ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "hsv_s": 0.5,
+    "hsv_v": 0.4
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,14 @@
+{
+  "note": "Từ thu2, chỉ bật mosaic (nâng cao) để model thấy vật nhỏ trong nhiều bối cảnh.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

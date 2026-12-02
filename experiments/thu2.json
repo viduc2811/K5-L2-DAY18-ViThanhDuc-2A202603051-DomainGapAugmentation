@@ -1,0 +1,12 @@
+{
+  "note": "Giảm xuống 100 ảnh mô phỏng: ít ảnh hơn có thể giảm lệch miền so với 200 ảnh.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
