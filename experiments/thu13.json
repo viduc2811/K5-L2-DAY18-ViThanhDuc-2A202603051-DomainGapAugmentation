@@ -1,0 +1,17 @@
+{
+  "note": "Như thu10 nhưng train 800 vòng lặp để xem imgsz 640 có học thêm được không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 1,
+    "fliplr": 0.5,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}

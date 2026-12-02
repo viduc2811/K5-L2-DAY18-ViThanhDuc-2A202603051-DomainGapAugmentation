@@ -1,0 +1,83 @@
+{
+  "name": "thu13",
+  "seed": 0,
+  "config": {
+    "note": "Như thu10 nhưng train 800 vòng lặp để xem imgsz 640 có học thêm được không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "mosaic": 1,
+      "fliplr": 0.5,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4
+    },
+    "offline": {},
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 171,
+  "labels": "b656c9378241",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 14,
+        "fp": 17,
+        "ap50": 46.2,
+        "recall": 56.0,
+        "precision": 45.2
+      },
+      "car": {
+        "support": 95,
+        "tp": 70,
+        "fp": 11,
+        "ap50": 82.8,
+        "recall": 73.7,
+        "precision": 86.4
+      },
+      "all": {
+        "support": 120,
+        "tp": 84,
+        "fp": 28,
+        "ap50": 64.5,
+        "recall": 70.0,
+        "precision": 75.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Như thu7 nhưng imgsz 640 để bắt người nhỏ tốt hơn.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 1,
+    "fliplr": 0.5,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}
