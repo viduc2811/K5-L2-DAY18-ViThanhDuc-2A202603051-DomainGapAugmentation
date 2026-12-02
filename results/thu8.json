@@ -1,0 +1,83 @@
+{
+  "name": "thu8",
+  "seed": 0,
+  "config": {
+    "note": "Như thu7 nhưng dùng 200 ảnh synth, kiểm tra thêm synth có giúp khi đã có augmentation không.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "mosaic": 1,
+      "fliplr": 0.5,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 79,
+  "labels": "b656c9378241",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 14,
+        "fp": 12,
+        "ap50": 44.3,
+        "recall": 56.0,
+        "precision": 53.8
+      },
+      "car": {
+        "support": 95,
+        "tp": 62,
+        "fp": 14,
+        "ap50": 72.9,
+        "recall": 65.3,
+        "precision": 81.6
+      },
+      "all": {
+        "support": 120,
+        "tp": 76,
+        "fp": 26,
+        "ap50": 58.6,
+        "recall": 63.3,
+        "precision": 74.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

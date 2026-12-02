@@ -1,0 +1,1 @@
+{"note": "Gộp thật + 100 synth + mosaic + lật + màu ở imgsz 480 mặc định. Mốc để so sánh các lần sau.", "real": 1, "synth": {"count": 100}, "augment": {"mosaic": 1, "fliplr": 0.5, "hsv_s": 0.5, "hsv_v": 0.4}, "offline": {}, "iterations": 400, "imgsz": 480, "freeze": 10}
